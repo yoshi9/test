@@ -19,3 +19,6 @@ function update_user_email($user_id, $email) {
 
 // 実行例
 update_user_email(1, "test@example.com");
+
+
+// emailをupdateする関数なのに、emailがemptyだったらreturnしてしまっている
