@@ -20,14 +20,14 @@
 
 class Property {
     public function display_type() {
-        echo "Some property";
+        echo "Some property\n";
     }
 
 }
 
 class Apartment extends Property {
     public function display_type() {
-        echo "Apartment";
+        echo "Apartment\n";
     }
 }
 
