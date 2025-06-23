@@ -31,8 +31,17 @@ class Apartment extends Property {
     }
 }
 
+class House extends property {
+    public function display_type(){
+        echo $some_property.$Apartment;
+    }
+}
+
 $apartment = new Apartment();
 $apartment->display_type();
 
 $property = new Property();
+$property->display_type();
+
+$property = new House();
 $property->display_type();

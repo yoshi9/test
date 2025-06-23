@@ -13,7 +13,7 @@
 # php problem2.php 
 
 # 設計意図
-#
+# アメリカなら専用の変数作って逆にした
 #
 #
 #
@@ -22,14 +22,23 @@
 class User {
     private $first_name;
     private $last_name;
+    private $nickname;
+    private $country;
 
     public function __construct($first_name, $last_name) {
         $this->first_name = $first_name;
         $this->last_name = $last_name;
     }
 
+    public function display_nickname() {
+    }
+
     public function display_name() {
-        return $this->first_name . ' ' . $this->last_name;
+        if ($country == 'US')  {
+        $last_name = $name1;
+        $first_name = $name2;
+        }   
+        return;
     }
 }
 

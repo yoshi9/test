@@ -19,3 +19,7 @@ function update_user_email($user_id, $email) {
 
 // 実行例
 update_user_email(1, "test@example.com");
+
+// 説明
+#SQLインジェクション→ID、メールが両方入ってないと送信できないようにしている。メールとIDどちらか入ってるかにする。
+#
