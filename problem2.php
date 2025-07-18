@@ -13,25 +13,39 @@
 # php problem2.php 
 
 # 設計意図
-#
+#display_nameに出力させる為、country（国）とnickname（ニックネーム）の２つの属性追加の処理をユーザークラスの上部に配置。
 #
 #
 #
 #
 
 class User {
+    public $country;
+    public $nickname;
     private $first_name;
     private $last_name;
 
     public function __construct($first_name, $last_name) {
+        if ($flag == true) {  // もし〇〇なら
+  // 任意の処理を記述
+} else {  // もし〇〇でなければ（否定の条件分岐）
+  // 任意の処理を記述
+}
+
+
+
         $this->first_name = $first_name;
         $this->last_name = $last_name;
     }
 
     public function display_name() {
         return $this->first_name . ' ' . $this->last_name;
+        return $this->nickname . ' ' . $this->nickname;
     }
+
 }
+
+
 
 $user = new User('taro', 'yamada');
 echo $user->display_name();
