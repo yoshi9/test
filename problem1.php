@@ -5,6 +5,7 @@
 
 # 補足 (実行方法)
 # php problem1.php 
+# SQL インジェクションと emptyの指摘
 
 function update_user_email($user_id, $email) {
     if (empty($user_id) || empty($email)) {

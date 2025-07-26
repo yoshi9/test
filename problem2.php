@@ -13,8 +13,8 @@
 # php problem2.php 
 
 # 設計意図
-#
-#
+#ユーザーの名前を管理して表示するプログラム
+#Userクラスを作りfirst_nameとlast_nametoiujyouhowohozonn
 #
 #
 #
