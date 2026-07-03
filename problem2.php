@@ -22,6 +22,8 @@
 class User {
     private $first_name;
     private $last_name;
+    private $country;
+    private $nickname;
 
     public function __construct($first_name, $last_name) {
         $this->first_name = $first_name;
@@ -29,9 +31,16 @@ class User {
     }
 
     public function display_name() {
+        if($nickname != null){
+            echo $nickname;
+\\        }else if{$nickname != null || $country =japan){
         return $this->first_name . ' ' . $this->last_name;
     }
+    
 }
 
 $user = new User('taro', 'yamada');
 echo $user->display_name();
+
+
+
